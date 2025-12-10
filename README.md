@@ -14,6 +14,7 @@ python /usr/pycross/main.py --toml /usr/pycross/pycross_config.toml
 - [ ] Update xiFDR version check to get the version string from calling xiSearch rather than hardcoding.
 - [ ] Replace current input parsing with quantms ThermoRawFileParser module.
 - [ ] Allow submodules to read from the command line if necessary for Nextflow integration.
+- [ ] Replace xiSEARCH wrapper sections (linear search and crosslinking search) with direct calls to the .jar through Nextflow.
 - [ ] Unit tests for:
     - [ ] Input conversion
     - [ ] Linear Search
