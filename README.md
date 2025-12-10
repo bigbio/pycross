@@ -7,6 +7,7 @@ By default, it is assumed the end user will grant the docker container access to
 docker build -t pycross
 docker run -it pycross bash
 python /usr/pycross/main.py --toml /usr/pycross/pycross_config.toml
+```
 
 ## TODOS
 - [ ] Add human friendly parsing for memory limit. E.G. Allowing 90GB or 90,000,000,000 instead of 90000000000.
