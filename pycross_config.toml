@@ -1,0 +1,18 @@
+# All provided paths must be absolute, as they do not undergo any parsing by the shell prior to usage.
+INPUT = "/data/" # Input may be either a single .raw, .mzml, or .mgf file or a directory containing one or more of those files.
+FASTA_DB = "/data/database.fasta" # Must be specified if any search is performed.
+OUTPUT_DIRECTORY = "/data/pycross_output" # If unspecified, defaults to OUTPUT in the directory of INPUT.
+#MAX_THREADS = "None" # Max number of threads to be used by xiSEARCH and polars.
+#MEM_LIMIT = "None" # Maximum memory usage in bytes, primarily used to restrict xiSEARCH usage.
+
+THERMO_RAW_FILE_PARSER_PATH = "/usr/ThermoRawFileParser/ThermoRawFileParser" # Only necessary if providing .raw files as input.
+XI_SEARCH_PATH = "/usr/xiSEARCH_1.8.11/xiSEARCH.jar" # Must be specified if any search is performed.
+XI_FDR_PATH = "/usr/xiSearch_1.8.11/xiFDR-2.3.10.jar" # Only necessary if performing FDR correction after a crosslinking search.
+
+XI_SEARCH_LINEAR_CONFIG = "/data/xi_linear.conf" # Necessary for recalibration, follows standard xiSEARCH conventions
+XI_SEARCH_CROSSLINKING_CONFIG = "/data/xi_crosslinking.conf" # Necessary for crosslinking search, follows standard xiSEARCH conventions
+
+DO_RECALIBRATION = true
+DO_CROSSLINKING_SEARCH = true
+DO_MASS_ERROR_PLOTS = true
+DO_FDR = true
