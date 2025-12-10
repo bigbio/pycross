@@ -20,4 +20,3 @@ python /usr/pycross/main.py --toml /usr/pycross/pycross_config.toml
     - [ ] Mass Recalibration
     - [ ] Crosslinking Search
     - [ ] FDR Correction
-```
